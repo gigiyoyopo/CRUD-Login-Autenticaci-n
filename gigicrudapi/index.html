@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/estilos-pro.css" rel="stylesheet">
+
+    <title>gigiAPI BD</title>
+</head>
+<body class="bg-light">
+    <div class="container py-4">
+
+        <div class="d-flex align-items-center justify-content-between mb-3">
+            <h1 class="h3 mb-0">
+                CRUD Usuarios (AJAX Vanilla + Bootstrap 5.0)
+            </h1>
+            <span class="badge bg-secondary">
+                fetch + JSON
+            </span>
+        </div>
+
+        <div class="alert alert-info">
+            Cambia <strong> API_BASE </strong> según tu backend.
+        </div>
+
+        <div class="row g-3">
+
+            <!-- FORM -->
+            <div class="col-lg-5">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white">
+                        <strong>Registrar / Actualizar</strong>
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="mb-3">
+                            <label for="userId" class="form-label">
+                                ID (solo para actualizar / eliminar)
+                            </label>
+                            <input id="userId" class="form-control" placeholder="Ej: 1"/>
+                            <div class="form-text">
+                                Deja vacío para crear un nuevo usuario. (POST)
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nombre</label>
+                            <input id="name" class="form-control" placeholder="Ej: gigiyoyopo"/>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input id="email" class="form-control" placeholder="Ej: gigiyoyopo@gmail.com"/>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input id="telefono" class="form-control" placeholder="Ej: 5501234567"/>
+                        </div>
+
+                        <!-- BOTONES -->
+                        <div class="d-flex flex-wrap gap-2">
+                            <button id="btnCreate" class="btn btn-primary">POST - Registrar</button>
+                            <button id="btnUpdate" class="btn btn-warning">PUT - Actualizar</button>
+                            <button id="btnGet" class="btn btn-outline-primary">GET - Consultar</button>
+                            <button id="btnDelete" class="btn btn-danger">DELETE - Eliminar</button>
+                            <button id="btnClear" class="btn btn-outline-secondary">Limpiar</button>
+
+                            <!-- NUEVAS APIS -->
+                            <button id="btnPoke" class="btn btn-dark">POKE API</button>
+                            <button id="btnApi5" class="btn btn-success">API 5DSM1</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- OUTPUT -->
+            <div class="col-lg-7">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white d-flex justify-content-between">
+                        <strong>Resultado / Log</strong>
+                        <button id="btnCopy" class="btn btn-sm btn-outline-secondary">
+                            Copiar JSON
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <pre id="output" 
+                            class="mb-0 p-3 bg-dark text-light rounded"
+                            style="
+                                min-height: 260px;
+                                max-height: 300px;
+                                overflow-y: auto;
+                                overflow-x: auto;
+                                white-space: pre-wrap;
+                                word-break: break-word;
+                            ">{ }</pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TABLE -->
+            <div class="col-12">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-white d-flex justify-content-between">
+                        <strong>Usuarios</strong>
+                        <button id="btnRefresh" class="btn btn-sm btn-outline-primary">
+                            Refrescar lista (GET)
+                        </button>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nombre</th>
+                                    <th>Email</th>
+                                    <th>Teléfono</th>
+                                </tr>
+                            </thead>
+                            <tbody id="userTbody">
+                                <tr>
+                                    <td colspan="4">Sin datos</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CONTENEDOR APIs -->
+        <div class="row mt-4" id="contenedor-api"></div>
+
+    </div>
+
+    <!-- TOAST -->
+    <div class="position-fixed bottom-0 end-0 p-3">
+        <div id="toast" class="toast">
+            <div class="toast-header">
+                <strong class="me-auto">Info</strong>
+                <small id="toastTime">Ahora</small>
+                <button class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div id="toastBody" class="toast-body">Listo.</div>
+        </div>
+    </div>
+
+    <div id="contadorInactividad" class="contador">30</div>
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/mijs.js"></script>
+</body>
+</html>

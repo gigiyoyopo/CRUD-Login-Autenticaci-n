@@ -1,0 +1,274 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+#contenedor-api {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* CARD BASE */
+.poke-card {
+    background: #f3f4f6;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* HOVER estilo Simpsons */
+.poke-card:hover {
+    background: #fff8dc;
+    border-color: #facc15;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(250, 204, 21, 0.3);
+}
+
+/* IMAGEN */
+.poke-img {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.poke-img img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+/* NOMBRE */
+.poke-name {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 5px;
+    text-transform: capitalize;
+}
+
+/* SUBINFO */
+.poke-sub {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+/* BADGES */
+.poke-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    margin: 2px;
+    background: #e5e7eb;
+}
+
+/* STATS */
+.poke-extra {
+    font-size: 0.75rem;
+    color: #374151;
+    margin-top: 5px;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.card-api {
+    transition: 0.3s;
+}
+
+.card-api:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background: linear-gradient(135deg, #0a0f1f, #0d1b2a);
+    color: #e0e6ed;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glass effect */
+.card {
+    background: rgba(20, 30, 50, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.btn {
+    border-radius: 12px;
+    transition: all 0.25s ease;
+    font-weight: 500;
+}
+
+/* Glow effect */
+.btn-primary {
+    background: #3a86ff;
+    border: none;
+    box-shadow: 0 0 10px rgba(58,134,255,0.5);
+}
+
+.btn-primary:hover {
+    background: #4ea1ff;
+    box-shadow: 0 0 20px rgba(58,134,255,0.9);
+}
+
+/* POKE botón */
+#btnPoke {
+    background: linear-gradient(45deg, #ffcb05, #ff5733);
+    border: none;
+    color: #000;
+    font-weight: bold;
+}
+
+#btnPoke:hover {
+    transform: scale(1.05);
+}
+
+/* API 5 botón */
+#btnApi5 {
+    background: linear-gradient(45deg, #00c9a7, #005f73);
+    border: none;
+    color: #fff;
+}
+
+#btnApi5:hover {
+    transform: scale(1.05);
+}
+
+.form-control {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: #3a86ff;
+    box-shadow: 0 0 10px rgba(58,134,255,0.6);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+}
+
+.table {
+    color: #e0e6ed;
+}
+
+.table thead {
+    background: rgba(255,255,255,0.05);
+}
+
+.table-hover tbody tr:hover {
+    background: rgba(58,134,255,0.15);
+    transition: 0.2s;
+}
+
+#output {
+    background: #0b1220;
+    color: #00f5d4;
+    font-family: monospace;
+    border-radius: 12px;
+    overflow-y: auto;
+}
+
+/* Scroll bonito */
+#output::-webkit-scrollbar {
+    width: 6px;
+}
+
+#output::-webkit-scrollbar-thumb {
+    background: #3a86ff;
+    border-radius: 10px;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 18px;
+    background: rgba(20,30,50,0.7);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    animation: fadeInUp 0.6s ease;
+}
+
+.login-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card, .btn {
+    animation: fadeInUp 0.4s ease;
+}
+
+.contador {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #00f5d4;
+    background: rgba(0,0,0,0.5);
+    padding: 8px 14px;
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+}

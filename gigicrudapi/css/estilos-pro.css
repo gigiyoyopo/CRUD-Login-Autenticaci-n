@@ -1,0 +1,87 @@
+.contador{
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    background: rgba(0,0,0,0.7);
+    color: #00f0ff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00f0ff;
+}
+
+/* CONTENEDOR */
+#contenedor-api {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* CARD BASE */
+.poke-card {
+    background: #f3f4f6;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* HOVER estilo Simpsons */
+.poke-card:hover {
+    background: #fff8dc;
+    border-color: #facc15;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(250, 204, 21, 0.3);
+}
+
+/* IMAGEN */
+.poke-img {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.poke-img img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+/* NOMBRE */
+.poke-name {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 5px;
+    text-transform: capitalize;
+}
+
+/* SUBINFO */
+.poke-sub {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+/* BADGES */
+.poke-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    margin: 2px;
+    background: #e5e7eb;
+}
+
+/* STATS */
+.poke-extra {
+    font-size: 0.75rem;
+    color: #374151;
+    margin-top: 5px;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
